@@ -1,0 +1,15 @@
+/* S7Cord Stereo Installer Modal */
+.stereo-modal {
+    width: 500px;
+    max-width: 90vw;
+    border-radius: 16px;
+    overflow: hidden;
+    background: #1a1a1a;
+}
+
+.stereo-modal code {
+    background: #0a0a0a;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-size: 11px;
+}
