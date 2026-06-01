@@ -59,7 +59,7 @@ npm install -g pnpm
 
 ```bash
 git clone https://github.com/almhtrfmaks5462-lgtm/s7
-cd S7Cord
+cd S7
 pnpm install
 pnpm build
 ```
@@ -149,7 +149,7 @@ npm install -g pnpm
 
 ```bash
 git clone https://github.com/almhtrfmaks5462-lgtm/s7
-cd S7Cord
+cd S7
 pnpm install
 pnpm build
 ```
